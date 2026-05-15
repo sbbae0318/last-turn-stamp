@@ -1,0 +1,19 @@
+{
+  "name": "last-turn-stamp",
+  "version": "0.1.0",
+  "description": "Show last assistant turn's running/completed state with timing and tokens on the Claude Code statusLine",
+  "author": {
+    "name": "sbbae",
+    "url": "https://github.com/sbbae0318"
+  },
+  "homepage": "https://github.com/sbbae0318/last-turn-stamp",
+  "repository": "https://github.com/sbbae0318/last-turn-stamp",
+  "keywords": [
+    "claude-code",
+    "statusline",
+    "timer",
+    "tokens",
+    "running",
+    "completed"
+  ]
+}

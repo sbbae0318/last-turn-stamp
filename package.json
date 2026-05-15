@@ -1,0 +1,17 @@
+{
+  "name": "last-turn-stamp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code statusLine plugin: shows running/completed state of the last assistant turn",
+  "main": "src/statusline.js",
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sbbae0318/last-turn-stamp.git"
+  }
+}

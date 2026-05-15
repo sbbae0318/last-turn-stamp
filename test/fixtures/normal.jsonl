@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2026-05-11T14:32:04.700Z","message":{"role":"user","content":"hello"}}
+{"type":"assistant","timestamp":"2026-05-11T14:32:07.123Z","message":{"role":"assistant","content":"hi","usage":{"input_tokens":11234,"output_tokens":987}}}

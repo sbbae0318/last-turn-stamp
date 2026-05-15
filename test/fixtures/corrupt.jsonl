@@ -1,0 +1,4 @@
+{"type":"user","timestamp":"2026-05-11T14:32:04.700Z","message":{"role":"user","content":"q"}}
+this line is not valid json
+{"type":"assistant","timestamp":"2026-05-11T14:32:07.123Z","message":{"role":"assistant","content":"a","usage":{"input_tokens":100,"output_tokens":50}}}
+{not valid either
